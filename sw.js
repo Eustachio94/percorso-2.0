@@ -1,6 +1,6 @@
 // Tiene una copia dei file dell'app per l'uso offline. I dati personali non passano da qui.
 // Quando cambi un file dell'app, aumenta il numero di versione.
-const CACHE = "percorso2-app-3";
+const CACHE = "percorso2-app-4";
 const FILE = ["./", "index.html", "manifest.webmanifest", "font.woff2", "titoli.woff2", "icona2-192.png", "icona2-512.png", "icona2-maschera-512.png"];
 
 self.addEventListener("install", e => {
